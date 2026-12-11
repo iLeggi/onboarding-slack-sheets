@@ -17,6 +17,7 @@ Cada pessoa ganha uma conversa no Slack com as tarefas de cada setor, prazos em 
 - Decisões da 1ª fase (aprovar, efetivar direto, encerrar) e da 2ª fase, com foco de desenvolvimento.
 - A **pessoa de referência** recebe só as próprias tarefas por mensagem direta, sem acesso às informações sensíveis do canal.
 - Suporte a **usuário compartilhado** (equipes operacionais que usam um login genérico do Slack).
+- NR (ou outro curso obrigatório) depois da efetivação: o RH/DP registra se a pessoa já possui (com vencimento e lembrete de renovação) ou se precisa agendar o curso.
 
 **Desligamento (offboarding)**
 - Duas entradas, um só trilho: formulário *Offboarding* (funcionários efetivados) ou botão **Encerrar integração** (período de experiência).
@@ -24,7 +25,6 @@ Cada pessoa ganha uma conversa no Slack com as tarefas de cada setor, prazos em 
 - Na experiência, a lista de devolução sai do que foi **realmente entregue** na integração.
 - Registro em canal privado; TI, Compras e gestor(a) recebem só as próprias tarefas por mensagem direta.
 - Pesquisa de saída opcional, a critério da Diretoria.
-- NR (ou outro curso obrigatório) depois da efetivação: o RH/DP registra se a pessoa já possui (com vencimento e lembrete de renovação) ou se precisa agendar o curso.
 
 **Acompanhamento**
 - **Aba Início do app no Slack**: cada pessoa vê o que é dela; RH/DP e Diretoria veem o panorama, prazos legais, atrasadas (com "Lembrar responsável"), alertas, decisões e desligamentos em andamento.
