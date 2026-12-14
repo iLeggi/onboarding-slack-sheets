@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se você usar este projeto, cite-o com os dados abaixo."
+title: "Onboarding e Offboarding no Slack + Google Planilhas"
+type: software
+authors:
+  - family-names: "Pileggi"
+    given-names: "Igor"
+    alias: "iLeggi"
+repository-code: "https://github.com/iLeggi/onboarding-slack-sheets"
+abstract: "Automação gratuita de integração (onboarding) e desligamento (offboarding) de funcionários com Slack, Google Planilhas e Google Apps Script."
+keywords:
+  - slack
+  - google-apps-script
+  - google-sheets
+  - onboarding
+  - offboarding
+  - recursos-humanos
+license: MIT
+version: "3.3.1"
+date-released: "2026-12-11"
