@@ -1,13 +1,12 @@
-# Onboarding e Offboarding no Slack + Google Planilhas
+# Onboarding e Offboarding no Slack + Google Planilhas/Apps Script
 
-Automação gratuita para **integrar pessoas novas** durante o período de experiência (90 dias, em duas fases de 45) e para **conduzir desligamentos** em 10 dias, usando só o que a empresa já tem: **Slack**, **Google Planilhas** e **Google Apps Script**.
+Automação voltada para pequenas empresas sem RH estruturado ou que terceirizam a área (com baixo fluxo de contratações), destinada a **integrar novos colaboradores** durante o período de experiência (90 dias, divididos em duas etapas de 45) e **gerenciar desligamentos** em 10 dias, utilizando apenas: **Slack, Google Planilhas e Google Apps Script.**
 
 Cada pessoa ganha uma conversa no Slack com as tarefas de cada setor, prazos em dias úteis, botão **Concluir**, lembretes diários, pesquisas de 1 clique e as decisões do 45º e do 90º dia registradas no prazo.
 
 > Implementação base gerada com auxílio do Claude Opus 5.5 (Anthropic) e revisada/otimizada por [Igor Pileggi](https://github.com/iLeggi). Licença MIT.
 
 ## O que faz
-
 **Integração (onboarding)**
 - Formulário no Slack abre a integração; em até 1 minuto nasce a conversa da pessoa no canal.
 - Tarefas por setor (modelo editável na planilha), com responsável, prazo e botão **Concluir** restrito a quem é responsável.
