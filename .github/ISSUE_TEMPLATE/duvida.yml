@@ -1,0 +1,26 @@
+name: "Dúvida ou sugestão"
+description: "Pergunte como fazer algo ou sugira uma melhoria"
+title: "[Dúvida] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pelo contato! ⚠️ **Nunca cole** tokens (`xoxb-…`), IDs do Slack, nomes de colegas ou dados da sua empresa.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: O que você quer fazer?
+      options:
+        - Tirar uma dúvida de instalação ou uso
+        - Sugerir uma melhoria
+        - Outro assunto
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: Conte com detalhes
+      description: Em qual etapa da instalação você está? O que já tentou?
+    validations:
+      required: true
