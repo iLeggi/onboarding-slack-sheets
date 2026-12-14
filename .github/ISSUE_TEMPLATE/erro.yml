@@ -1,0 +1,35 @@
+name: "Relatar um erro"
+description: "Algo não funcionou como esperado"
+title: "[Erro] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! ⚠️ **Nunca cole** tokens (`xoxb-…`), IDs do Slack, nomes de colegas ou dados da sua empresa. Apague essas informações do texto e dos prints antes de enviar.
+  - type: textarea
+    id: o-que-tentou
+    attributes:
+      label: O que você tentou fazer?
+      placeholder: "Ex.: abri o formulário de Onboarding para uma pessoa nova"
+    validations:
+      required: true
+  - type: textarea
+    id: o-que-aconteceu
+    attributes:
+      label: O que aconteceu?
+      description: Copie a mensagem de erro ou a linha da aba **Log** da planilha.
+    validations:
+      required: true
+  - type: textarea
+    id: o-que-esperava
+    attributes:
+      label: O que você esperava que acontecesse?
+  - type: input
+    id: versao
+    attributes:
+      label: Versão
+      description: Aparece no topo do arquivo `src/onboarding.gs`.
+      placeholder: "3.3.1"
+    validations:
+      required: true
